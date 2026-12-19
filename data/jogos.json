@@ -69,6 +69,7 @@
 "ASTRO_TEAM": "https://dzmv1mxivz48k.cloudfront.net/profile-pictures/972349db0e0196a7a1227c335f8e291e/moderated/01M5PC7GEFYJP55X63VXVNPZK2.jpg",
 "ASTRO_TEAM01LL": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/profile-pictures/avatar_detailed3d_4_4f792f.webp",
 "ATSAM_Studio": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/profile-pictures/avatar_anime_4_14470a.webp",
+"AVENGER_100": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/profile-pictures/avatar_pixel_2_e797d6.webp",
 "AY9NXStudio": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/profile-pictures/avatar_pixel_5_1b4132.webp",
 "AZgamestudio": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/profile-pictures/avatar_pixel_1_715e82.webp",
 "Aalisha": "https://dzmv1mxivz48k.cloudfront.net/profile-pictures/20e46ecc9466f3441fa53f57072eb6f7/moderated/01M89JC7ZQYDJZKZ8B5MH5RM7S.jpg",
@@ -1645,7 +1646,7 @@
 "Witjaksana": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/profile-pictures/image_821_bmg4c1.webp",
 "WizardForge": "https://dzmv1mxivz48k.cloudfront.net/profile-pictures/4c81393711ac188cddbc5ce3790ea4dc/moderated/01M7B73WGS4JC618Q0WNP2M81F.jpg",
 "Wolf_yeager7790": "https://dzmv1mxivz48k.cloudfront.net/profile-pictures/7883647e64f646ee68b33fa66a1b4e80/moderated/01M68VYRP7V2QS52FS1T4XS2WT.jpg",
-"Wolfgang": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/profile-pictures/image_13_isd6nz.webp",
+"Wolfgang": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/profile-pictures/avatar_anime_4_14470a.webp",
 "Wolfx07": "https://dzmv1mxivz48k.cloudfront.net/profile-pictures/8e1a8a00fa84d855b30b1e3680133b8a/moderated/01M4GCKR4M47C38WT00CA8P3FG.jpg",
 "WoodNose3005": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/profile-pictures/avatar_pixel_5_1b4132.webp",
 "World_waar": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/profile-pictures/avatar_anime_4_14470a.webp",
@@ -4841,6 +4842,12 @@
 "https://dzmv1mxivz48k.cloudfront.net/images/Google_109635203111617896762/1780581725458_01KT9F1X8HMN5RQN0CS6NKAM88.pengu.webp",
 1775182307
 ],
+"01KN521JS0TKVQ0YBXRRC3YNNG": [
+"Dalgona Delight",
+"Prince1",
+"https://d2oir5eh8rty2e.cloudfront.net/assets/images/thumbnail_116a7c87-c361-4381-8fe6-d3d2d67fe279.webp",
+1775073932
+],
 "01KN6BF7Y4KCVMX9ZS55NEV9M9": [
 "PAC-MAN Classic",
 "lilynette",
@@ -5032,6 +5039,12 @@
 "dantg",
 "https://d16qq0o35va7kz.cloudfront.net/images/Google_111118554261074064739/1777401519584_01KQAP5QF09M10Q61F2JCM9X50.ChatGPT Image Apr 28, 2026, 03_38_31 PM.png",
 1776834592
+],
+"01KPEXF38YTC54DD5ZFB8THJR0": [
+"Text Message Terror",
+"reubenschu",
+"https://d2oir5eh8rty2e.cloudfront.net/assets/images/thumbnail_be405c33-f2df-4668-8662-d238b294ed7d.webp",
+1776473406
 ],
 "01KPFD6SJZBPAAR6T19H4C0QRF": [
 "Buildcraft",
@@ -24956,7 +24969,7 @@
 "01M5NC9PBCYQCGZ85S7JT1JCN0": [
 "Jungle: Rebel Base Strike",
 "Rizchplay",
-"https://d2oir5eh8rty2e.cloudfront.net/assets/images/79f8ad8396864d1484b41e97fe526974.webp",
+"https://d2oir5eh8rty2e.cloudfront.net/assets/images/77f953df56974f7498a6591c398d10a8.webp",
 1792828117
 ],
 "01M5NFSMZTJKRM8M2NJM0BP16G": [
@@ -28219,7 +28232,7 @@
 ],
 "01M63D3ECAJS4VAYXQ5849PYNJ": [
 "BEN 10 ALIEN WORLD 3D",
-"Shadow_N",
+"GameVibe",
 "https://dzmv1mxivz48k.cloudfront.net/images/b8a16380-30e1-704d-6c3d-09b04172d790/1793282039751_01M63Z0QY7QCA8YB41391EW3FM.1000051331.png",
 1793282814
 ],
@@ -29209,7 +29222,7 @@
 ],
 "01M65ZKGEBDBVJ9NW46M025BGY": [
 "Wild Mountain Drivers",
-"ay9nx",
+"AY9NXStudio",
 "https://d2oir5eh8rty2e.cloudfront.net/assets/images/ff0a1ac5ceca4073a7a1905685a2bd70.webp",
 1793981338
 ],
@@ -46375,7 +46388,7 @@
 ],
 "01M7921KR5ZEBAKTMKP0EVEQH6": [
 "Amazon Wilds",
-"bot.Gon",
+"pookiegames",
 "https://d2oir5eh8rty2e.cloudfront.net/assets/images/65c0dfd6a8d74cc8ba3342c35c22a262.webp",
 1794530583
 ],
@@ -47545,7 +47558,7 @@
 ],
 "01M7ANYZBYB2PDXB2AKTQS0VHH": [
 "SQUID GAME MINI GAME",
-"AGENT_001",
+"AVENGER_100",
 "https://d2oir5eh8rty2e.cloudfront.net/assets/images/96319a8e44944daf805d5d9f823a4db5.webp",
 1794645573
 ],
@@ -52622,7 +52635,7 @@
 "01M7HQF5H65FW735XMG0H5TDCV": [
 "Draw One Part: Fairy Tales",
 "CashFlowGames",
-"https://d2oir5eh8rty2e.cloudfront.net/assets/images/thumbnail_d563ceb9-4444-4a2a-8813-10a506f2d3ba.webp",
+"https://d2oir5eh8rty2e.cloudfront.net/assets/images/thumbnail_8a1152f0-aa00-43a0-966c-670acb8be100.webp",
 1794862688
 ],
 "01M7HQGW1KP0YVT0Q0A3ZNYP8A": [
@@ -56134,6 +56147,12 @@
 "ASTRONIX",
 "https://d2oir5eh8rty2e.cloudfront.net/assets/images/49cd58d160504d41ab94c7da528eaea3.webp",
 1795078688
+],
+"01M7PPRNEGQYBVDYHRR2C0F9F2": [
+"Squid Love Challenge 💗👑",
+"GalaxyGamer",
+"https://d2oir5eh8rty2e.cloudfront.net/assets/images/6e198f0f91844546addf7979a83dcbf7.png",
+1795088509
 ],
 "01M7PQ9F85WRJ1Z37QMVEQG6W9": [
 "DRESS UP  PRINCESS Rose",
